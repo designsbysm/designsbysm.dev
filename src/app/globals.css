@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 :root {
-	--background: #171717;
+	--background: #080808;
+	--fallback: #404040;
 	--foreground: #ffffff;
 }
 
 @theme inline {
 	--color-background: var(--background);
+	--color-fallback: var(--fallback);
 	--color-foreground: var(--foreground);
 }
 
