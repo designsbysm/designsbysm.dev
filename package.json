@@ -1,0 +1,26 @@
+{
+	"dependencies": {
+		"next": "16.5.0",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
+		"@designsbysm/shared-config": "^1.0.1",
+		"@tailwindcss/turbopack": "4.3.3",
+		"@types/node": "26.6.12",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"tailwindcss": "4.3.5",
+		"typescript": "^7.0.2"
+	},
+	"name": "@designsbysm/word-clock-nextjs",
+	"private": true,
+	"scripts": {
+		"build": "next build",
+		"dev": "next dev",
+		"lint": "biome check --write",
+		"serve": "next start",
+		"typecheck": "tsc -build -noEmit"
+	}
+}
