@@ -1,6 +1,6 @@
 export const NUMBER_OF_COLUMNS = 13;
 
-export const NUMBER_OF_ROWS = 8;
+export const NUMBER_OF_ROWS = 11;
 
 export type Cell = {
 	character?: string;

@@ -1,4 +1,4 @@
-import type { Cell, Grid } from "@/lib/types";
+import type { Cell, Grid } from "./types";
 
 type FunctionProps = {
 	columns: number;

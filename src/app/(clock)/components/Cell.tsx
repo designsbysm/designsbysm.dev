@@ -1,4 +1,4 @@
-import type { Cell } from "@/lib/types";
+import type { Cell } from "../lib/types";
 
 type ComponentProps = {
 	cell: Cell;

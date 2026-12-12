@@ -1,4 +1,4 @@
-import type { Grid } from "@/lib/types";
+import type { Grid } from "./types";
 
 export const gridFallbacks = (grid: Grid): Grid => {
 	const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";

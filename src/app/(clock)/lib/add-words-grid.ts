@@ -1,5 +1,5 @@
-import { addWordsWords } from "@/lib/add-words-words";
-import type { Grid, Word } from "@/lib/types";
+import { addWordsWords } from "./add-words-words";
+import type { Grid, Word } from "./types";
 
 export const addWordsGrid = (grid: Grid, words: Word[]): Grid =>
 	grid.map((row, index) => {

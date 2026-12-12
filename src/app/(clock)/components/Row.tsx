@@ -1,5 +1,5 @@
-import Cell from "@/components/Cell";
-import { NUMBER_OF_COLUMNS, type Row } from "@/lib/types";
+import { NUMBER_OF_COLUMNS, type Row } from "../lib/types";
+import Cell from "./Cell";
 
 type ComponentProps = {
 	row: Row;

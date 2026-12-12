@@ -1,4 +1,4 @@
-import type { Row, Word } from "@/lib/types";
+import type { Row, Word } from "./types";
 
 export const addWordsWords = (row: Row, words: Word[]): Row => {
 	const rowMap = new Map<number, string>();

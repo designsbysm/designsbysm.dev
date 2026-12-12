@@ -1,6 +1,6 @@
-import { wordListHours } from "@/lib/word-list-hours";
-import { wordListMinutes } from "@/lib/word-list-minutes";
-import { wordMapOthers } from "@/lib/word-map-others";
+import { wordListHours } from "./word-list-hours";
+import { wordListMinutes } from "./word-list-minutes";
+import { wordMapOthers } from "./word-map-others";
 
 export const getWordList = (hours: number, minutes: number) =>
 	[

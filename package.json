@@ -14,7 +14,7 @@
 		"tailwindcss": "4.3.5",
 		"typescript": "^7.0.2"
 	},
-	"name": "@designsbysm/word-clock-nextjs",
+	"name": "@designsbysm/designsbysm.dev",
 	"private": true,
 	"scripts": {
 		"build": "next build",

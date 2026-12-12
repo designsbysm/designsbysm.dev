@@ -1,4 +1,4 @@
-import { wordMapHours } from "@/lib/word-map-hours";
+import { wordMapHours } from "./word-map-hours";
 
 export const wordListHours = (hours: number, minutes: number) => {
 	if (minutes > 30) {

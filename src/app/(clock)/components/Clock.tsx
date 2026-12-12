@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Grid from "@/components/Grid";
-import { addWordsGrid } from "@/lib/add-words-grid";
-import { getWordList } from "@/lib/get-word-list";
-import { gridEmpty } from "@/lib/grid-empty";
-import { gridFallbacks } from "@/lib/grid-fallbacks";
-import { NUMBER_OF_COLUMNS, NUMBER_OF_ROWS } from "@/lib/types";
+import Grid from "@/app/(clock)/components/Grid";
+import { addWordsGrid } from "@/app/(clock)/lib/add-words-grid";
+import { getWordList } from "@/app/(clock)/lib/get-word-list";
+import { gridEmpty } from "@/app/(clock)/lib/grid-empty";
+import { gridFallbacks } from "@/app/(clock)/lib/grid-fallbacks";
+import { NUMBER_OF_COLUMNS, NUMBER_OF_ROWS } from "@/app/(clock)/lib/types";
 
-const Page = () => {
+const Component = () => {
 	const [now, setNow] = useState<Date>(new Date());
 	const [grid, setGrid] = useState(() =>
 		gridEmpty({ columns: NUMBER_OF_COLUMNS, rows: NUMBER_OF_ROWS }),
@@ -21,13 +21,14 @@ const Page = () => {
 	useEffect(() => {
 		const hours = now.getHours();
 		const minutes = now.getMinutes();
+
 		const words = getWordList(hours, minutes);
 
 		setGrid((currentGrid) => addWordsGrid(currentGrid, words));
 	}, [now]);
 
 	useEffect(() => {
-		const intervalId = setInterval(() => setNow(new Date()), 6000);
+		const intervalId = setInterval(() => setNow(new Date()), 60000);
 
 		return () => clearInterval(intervalId);
 	}, []);
@@ -41,4 +42,4 @@ const Page = () => {
 	);
 };
 
-export default Page;
+export default Component;

@@ -1,5 +1,5 @@
-import Row from "@/components/Row";
-import { type Grid, NUMBER_OF_ROWS } from "@/lib/types";
+import { type Grid, NUMBER_OF_ROWS } from "../lib/types";
+import Row from "./Row";
 
 type ComponentProps = {
 	grid: Grid;
