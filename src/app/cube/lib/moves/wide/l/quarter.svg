@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg height="136px" version="1.1" viewBox="0 0 136 136" width="136px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>3x3/notations/side/l</title>
+    <g fill="none" fill-rule="evenodd" id="3x3/notations/side/l" stroke="none" stroke-width="1" >
+        <g id="Cube" transform="translate(11.290800, 12.019800)">
+            <g fill="#505050" id="Right" transform="translate(57.209200, 14.160600)" >
+                <g id="Bottom" transform="translate(0.115700, 46.854800)">
+                    <polygon id="RBB" points="57.2759 0 57.2759 23.9809 38.1836 32.9739 38.1839 8.0359"></polygon>
+                    <polygon id="RBM" points="38.1836 8.0359 38.1836 32.9739 19.092 41.9667 19.0916 15.9966"></polygon>
+                    <polygon id="RBF" points="0 23.9404 19.0916 15.9966 19.0916 41.9667 0 50.9587"></polygon>
+                </g>
+                <g id="Equator" transform="translate(0.000000, 23.612000)">
+                    <polygon id="REB" points="57.3916 0 57.3916 23.3177 38.2996 31.2787 38.2996 6.9564"></polygon>
+                    <polygon id="REM" points="38.2993 6.956 38.2993 31.2784 19.2077 39.2394 19.2077 13.9124"></polygon>
+                    <polygon id="REF" points="0 20.8675 19.2073 13.9124 19.2073 39.2394 0.1157 47.1832"></polygon>
+                </g>
+                <g id="Top">
+                    <polygon id="RTB" points="57.3916 0 57.3916 23.612 38.2993 30.5684 38.2993 5.958"></polygon>
+                    <polygon id="RTM" points="38.2996 30.5684 19.2077 37.5244 19.2077 11.8765 38.2993 5.958"></polygon>
+                    <polygon id="RTF" points="0.1157 17.8135 19.2077 11.8765 19.2073 37.5244 1.36478917e-13 44.4795"></polygon>
+                </g>
+            </g>
+            <g id="Front" transform="translate(-0.000000, 14.160600)">
+                <g id="Bottom" transform="translate(0.000000, 46.929700)">
+                    <polygon fill="#505050" id="FBR" points="57.3249 23.884 57.3249 50.9097 38.2329 41.8919 38.2331 15.9217"></polygon>
+                    <polygon fill="#D8D8D8" id="FBM" points="38.2329 15.9217 38.2329 41.8919 19.1411 32.899 19.141 7.961"></polygon>
+                    <polygon fill="#D8D8D8" id="FBL" points="0.049 0 19.1411 7.9607 19.141 32.899 0 23.884"></polygon>
+                </g>
+                <g id="Top" transform="translate(0.000000, 0.000000)">
+                    <g id="Equator" transform="translate(0.000000, 23.612000)">
+                        <polygon fill="#505050" id="FER" points="57.3249 20.8675 57.3249 47.2017 38.2331 39.2395 38.2329 13.9125"></polygon>
+                        <polygon fill="#D8D8D8" id="FEM" points="38.2331 13.9125 38.2329 39.2395 19.141 31.2787 19.141 6.9564"></polygon>
+                        <polygon fill="#D8D8D8" id="FEL" points="0.049 23.3177 0 0 19.141 6.9564 19.1411 31.2787"></polygon>
+                    </g>
+                    <polygon fill="#505050" id="FTR" points="57.3249 17.8135 57.3249 44.4795 38.2329 37.5244 38.2329 11.8765"></polygon>
+                    <polygon fill="#D8D8D8" id="FTM" points="19.141 5.958 38.2329 11.8765 38.2331 37.5244 19.1411 30.5684"></polygon>
+                    <polygon fill="#D8D8D8" id="FTL" points="0 0 19.141 5.958 19.141 30.5684 0.049 23.612"></polygon>
+                </g>
+            </g>
+            <g id="Top" transform="translate(0.049000, 0.000000)">
+                <g id="Front" transform="translate(0.000000, 9.509500)">
+                    <polygon fill="#505050" id="TFR" points="38.1843 16.5271 57.2759 22.4646 76.3675 16.5271 57.2757 11.0261"></polygon>
+                    <polygon fill="#D8D8D8" id="TFM" points="38.1843 16.5276 57.2757 11.0261 38.0152 5.4453 18.9247 10.6091"></polygon>
+                    <polygon fill="#D8D8D8" id="TFL" points="0 4.6511 19.092 -3.55271368e-15 38.0152 5.5251 18.9247 10.6091"></polygon>
+                </g>
+                <g id="Standing" transform="translate(19.092300, 4.768800)">
+                    <polygon fill="#505050" id="TSR" points="57.2752 10.2662 76.2378 15.35 57.2752 21.2683 38.1836 15.76725"></polygon>
+                    <polygon fill="#D8D8D8" id="TSM" points="18.9229 10.186 38.1372 15.76725 57.2756 10.2662 38.09925 5.1332"></polygon>
+                    <polygon fill="#D8D8D8" id="TSL" points="18.9229 0 38.1372 5.1332 18.9229 10.2662 0 4.7407"></polygon>
+                </g>
+                <g id="Back" transform="translate(37.975200, 0.000000)">
+                    <polygon fill="#505050" id="TBR" points="57.6523 9.4858 76.5766 14.1606 57.3549 20.119 38.3278 15.035"></polygon>
+                    <polygon fill="#D8D8D8" id="TBM" points="57.6523 9.4858 38.3927 15.035 19.21635 9.9019 38.685 4.7688"></polygon>
+                    <polygon fill="#D8D8D8" id="TBL" points="38.687725 4.7688 19.21635 9.902 -7.10542736e-15 4.7688 19.338 0"></polygon>
+                </g>
+            </g>
+            <g id="Linework" stroke="#231F20" stroke-width="2" transform="translate(0.039900, 0.010200)" >
+                <line id="Stroke-43" x1="37.8861" x2="95.4691" y1="4.7217" y2="20.0887" ></line>
+                <line id="Stroke-44" x1="19.0775" x2="76.3765" y1="9.5166" y2="26.0266" ></line>
+                <line id="Stroke-45" x1="76.3983" x2="19.1013" y1="4.7979" y2="20.0889" ></line>
+                <line id="Stroke-46" x1="95.6366" x2="38.1936" y1="9.4756" y2="26.0266" ></line>
+                <line id="Stroke-47" x1="76.3768" x2="76.3768" y1="26.0264" y2="102.9714" ></line>
+                <line id="Stroke-48" x1="95.4686" x2="95.4686" y1="20.0889" y2="93.9799" ></line>
+                <line id="Stroke-49" x1="38.1932" x2="38.1932" y1="26.0264" y2="102.9714" ></line>
+                <line id="Stroke-50" x1="19.1014" x2="19.1014" y1="20.0889" y2="93.9799" ></line>
+                <polygon id="Stroke-51" points="57.285 0 114.561 14.15 114.561 84.964 114.57 84.982 57.285 111.964 0 84.982 0.009 84.964 0.009 14.15" stroke-linejoin="round" ></polygon>
+                <line id="Stroke-28" x1="57.285" x2="57.285" y1="31.9639" y2="111.9639" ></line>
+                <line id="Stroke-30" x1="57.285" x2="114.561" y1="31.9639" y2="14.1509" ></line>
+                <line id="Stroke-32" x1="0.0091" x2="57.2851" y1="14.1504" y2="31.9634" ></line>
+                <line id="Stroke-34" x1="57.285" x2="114.561" y1="58.6299" y2="37.7629" ></line>
+                <line id="Stroke-36" x1="0.0091" x2="57.2851" y1="37.7627" y2="58.6297" ></line>
+                <line id="Stroke-38" x1="57.285" x2="114.561" y1="84.9639" y2="61.0799" ></line>
+                <line id="Stroke-40" x1="0.0091" x2="57.2851" y1="61.0801" y2="84.9641" ></line>
+            </g>
+        </g>
+        <g id="Direction" stroke="#2196F3" stroke-width="4" transform="translate(40.819906, 73.005432) rotate(-89.000000) translate(-40.819906, -73.005432) translate(13.319906, 65.506564)" >
+            <line id="Line" x1="7.29553633e-15" x2="55" y1="7.19636741" y2="7.19636741" ></line>
+            <g id="Arrowhead" transform="translate(7.697500, 7.498867) scale(-1, 1) translate(-7.697500, -7.498867) translate(0.198633, 0.000000)">
+                <polyline id="Path" points="2.19636741 12.8013674 12.8013674 12.8013674 12.8013674 2.19636741" transform="translate(7.498867, 7.498867) rotate(-45.000000) translate(-7.498867, -7.498867) " ></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

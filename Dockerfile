@@ -1,11 +1,14 @@
 FROM node:26-alpine AS builder
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+ENV FONTAWESOME_NPM_TOKEN=null
 RUN npm install -g corepack && corepack enable
 WORKDIR /app
 
+COPY .npmrc .
 COPY package.json .
 COPY yarn.lock .
-RUN yarn install
+RUN --mount=type=secret,id=fontawesome_npm_token,env=FONTAWESOME_NPM_TOKEN \
+    yarn install
 
 COPY . .
 RUN yarn build

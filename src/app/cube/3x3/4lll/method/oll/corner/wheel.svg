@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg height="136px" version="1.1" viewBox="0 0 136 136" width="136px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53 (72520) - https://sketchapp.com -->
+    <title>3x3/4lll/oll/corner/wheel</title>
+    <desc>Created with Sketch.</desc>
+    <g fill="none" fill-rule="evenodd" id="3x3/4lll/oll/corner/wheel" stroke="none" stroke-width="1" >
+        <g id="3x3/2D">
+            <g id="3x3/Sides/Line">
+                <g id="Front" transform="translate(21.000000, 127.000000)">
+                    <path d="M94,0.5 L70,0.5" id="FR" stroke="#2196F3" stroke-linecap="square" stroke-width="4" ></path>
+                    <path d="M59,0.5 L35,0.5" id="FM"></path>
+                    <path d="M24,0.5 L0,0.5" id="FL"></path>
+                </g>
+                <g id="Right" transform="translate(125.500000, 20.500000)">
+                    <path d="M13,82.5 L-11,82.5" id="RF" transform="translate(1.000000, 82.500000) rotate(90.000000) translate(-1.000000, -82.500000) "></path>
+                    <path d="M13,47.5 L-11,47.5" id="RS" transform="translate(1.000000, 47.500000) rotate(90.000000) translate(-1.000000, -47.500000) "></path>
+                    <path d="M13,12.5 L-11,12.5" id="RB" transform="translate(1.000000, 12.500000) rotate(90.000000) translate(-1.000000, -12.500000) "></path>
+                </g>
+                <g id="Left" transform="translate(7.500000, 20.500000)">
+                    <path d="M13,82.5 L-11,82.5" id="LF" stroke="#2196F3" stroke-linecap="square" stroke-width="4" transform="translate(1.000000, 82.500000) rotate(90.000000) translate(-1.000000, -82.500000) "></path>
+                    <path d="M13,47.5 L-11,47.5" id="LS" transform="translate(1.000000, 47.500000) rotate(90.000000) translate(-1.000000, -47.500000) "></path>
+                    <path d="M13,12.5 L-11,12.5" id="LB" stroke="#2196F3" stroke-linecap="square" stroke-width="4" transform="translate(1.000000, 12.500000) rotate(90.000000) translate(-1.000000, -12.500000) "></path>
+                </g>
+                <g id="Back" transform="translate(21.000000, 9.000000)">
+                    <path d="M94,0.5 L70,0.5" id="BR" stroke="#2196F3" stroke-linecap="square" stroke-width="4" ></path>
+                    <path d="M59,0.5 L35,0.5" id="BM"></path>
+                    <path d="M24,0.5 L0,0.5" id="BL"></path>
+                </g>
+            </g>
+            <g id="3x3/Face" stroke="#000000">
+                <g id="Front" transform="translate(17.000000, 85.000000)">
+                    <rect fill="#D8D8D8" height="34" id="FR" stroke-width="2" width="34" x="68" y="0" ></rect>
+                    <rect fill="#2196F3" height="34" id="FM" stroke-width="2" width="34" x="34" y="0" ></rect>
+                    <rect fill="#D8D8D8" height="34" id="FL" stroke-width="2" width="34" x="0" y="0" ></rect>
+                </g>
+                <g fill="#2196F3" id="Section" transform="translate(17.000000, 51.000000)" >
+                    <rect height="34" id="SR" stroke-width="2" width="34" x="68" y="0" ></rect>
+                    <rect height="34" id="SM" stroke-width="2" width="34" x="34" y="0" ></rect>
+                    <rect height="34" id="SL" stroke-width="2" width="34" x="0" y="0" ></rect>
+                </g>
+                <g id="Back" transform="translate(17.000000, 17.000000)">
+                    <rect fill="#D8D8D8" height="34" id="BR" stroke-width="2" width="34" x="68" y="0" ></rect>
+                    <rect fill="#2196F3" height="34" id="BM" stroke-width="2" width="34" x="34" y="0" ></rect>
+                    <rect fill="#D8D8D8" height="34" id="BL" stroke-width="2" width="34" x="0" y="0" ></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
