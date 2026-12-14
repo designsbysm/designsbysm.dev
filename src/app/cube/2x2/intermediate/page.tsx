@@ -6,12 +6,10 @@ export const metadata: Metadata = {
 	title: "2x2 Intermediate",
 };
 
-// 					title: "2x2 Ortega",
-
 const method = [oll, basic];
 
-console.log("method", method);
+// console.log("method", method);
 
-const Page = () => <div></div>;
+const Page = () => <div>{JSON.stringify(method)}</div>;
 
 export default Page;

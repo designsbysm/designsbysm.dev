@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 
 const method = [oll, pbl];
 
-console.log("method", method);
+// console.log("method", method);
 
-const Page = () => <div></div>;
+const Page = () => <div>{JSON.stringify(method)}</div>;
 
 export default Page;

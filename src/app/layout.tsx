@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Source_Code_Pro } from "next/font/google";
 import "./globals.css";
+import SiteHeader from "@/components/header";
 
 export const metadata: Metadata = {
 	title: {
@@ -15,7 +16,10 @@ const sourceCodePro = Source_Code_Pro({
 
 const Layout = ({ children }: LayoutProps<"/">) => (
 	<html className={`${sourceCodePro.className} h-full antialiased`} lang="en">
-		<body>{children}</body>
+		<body>
+			<SiteHeader />
+			{children}
+		</body>
 	</html>
 );
 

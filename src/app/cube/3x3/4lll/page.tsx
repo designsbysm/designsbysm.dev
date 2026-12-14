@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 const method = [edgeOLL, cornerOLL, cornerPLL, edgePLL];
 
-console.log("method", method);
+// console.log("method", method);
 
-const Page = () => <div></div>;
+const Page = () => <div>{JSON.stringify(method)}</div>;
 
 export default Page;

@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+:root {
+	--brand-red: #ef3829;
+	--brand-orange: #f7941e;
+}
+
+@theme inline {
+	--color-brand-red: var(--brand-red);
+	--color-brand-orange: var(--brand-orange);
+}
+
 body {
 	font-family: "Source Code Pro", monospace;
 }
