@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+:root:has([data-theme="cube"]) {
 	--background: #f2f2f2;
 	--foreground: #171717;
 }

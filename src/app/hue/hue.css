@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+:root:has([data-theme="hue"]) {
 	--background: #000000;
 	--foreground: #ffffff;
 }

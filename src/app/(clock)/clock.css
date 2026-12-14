@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+:root:has([data-theme="clock"]) {
 	--background: #080808;
 	--fallback: #404040;
 	--foreground: #ffffff;
