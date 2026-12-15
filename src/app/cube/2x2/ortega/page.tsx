@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Method from "@/app/cube/components/Method";
 import { oll } from "../intermediate/method/oll";
 import { pbl } from "./method/pbl";
 
@@ -8,8 +9,6 @@ export const metadata: Metadata = {
 
 const method = [oll, pbl];
 
-// console.log("method", method);
-
-const Page = () => <div>{JSON.stringify(method)}</div>;
+const Page = () => <Method method={method} />;
 
 export default Page;

@@ -9,8 +9,10 @@ export type Slice = Record<"any" | "half" | "prime" | "quarter", Turn>;
 
 export type Category = Record<string, Slice>;
 
+export type Step = Turn | Turn[];
+
 export type Case = {
-	algorithm: (Turn | Turn[])[];
+	algorithm: Step[];
 	name: string;
 	svg: StaticImageData;
 };
