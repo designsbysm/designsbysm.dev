@@ -34,8 +34,8 @@ const Component = () => {
 	}, []);
 
 	return (
-		<div className="grid min-h-screen place-items-center">
-			<div className="size-[90vmin]">
+		<div className="grid min-h-svh place-items-center">
+			<div className="size-[85vmin]">
 				<Grid grid={grid} />
 			</div>
 		</div>
