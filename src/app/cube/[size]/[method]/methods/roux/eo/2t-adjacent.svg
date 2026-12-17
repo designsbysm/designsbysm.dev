@@ -23,7 +23,7 @@
             <g id="Front" transform="translate(11, 25.8457)">
                 <g id="Bottom" transform="translate(0, 46.6934)">
                     <polygon fill="#F44336" id="FBR" points="57.6157 24.455 57.6157 51.4807 38.5237 42.4629 38.5239 16.4927"></polygon>
-                    <polygon fill="#2196F3" id="FBM" points="38.5237 16.4927 38.5237 42.4629 19.4319 33.47 19.4318 8.532"></polygon>
+                    <polygon fill="#D8D8D8" id="FBM" points="38.5237 16.4927 38.5237 42.4629 19.4319 33.47 19.4318 8.532"></polygon>
                     <polygon fill="#F44336" id="FBL" points="0.3398 0.571 19.4319 8.5317 19.4318 33.47 0.2908 24.455"></polygon>
                 </g>
                 <g fill="#F44336" id="Equator" transform="translate(0, 23.4944)" >
