@@ -1,25 +1,13 @@
-import type { Metadata } from "next";
 import Figure from "@/app/cube/components/Figure";
-import Method from "@/app/cube/components/Method";
-import { cornerOLL } from "../4lll/method/oll/corner";
-import { cornerPLL } from "../4lll/method/pll/corner";
-import cmllImg from "./assets/cmll.svg";
-import fbImg from "./assets/fb.svg";
-import lseImg from "./assets/lse.svg";
-import sbImg from "./assets/sb.svg";
-import { eo } from "./method/eo";
-import { ep } from "./method/ep";
-import { lr } from "./method/lr";
+import StepName from "@/app/cube/components/StepName";
+import cmllImg from "./cmll.svg";
+import fbImg from "./fb.svg";
+import lseImg from "./lse.svg";
+import sbImg from "./sb.svg";
 
-export const metadata: Metadata = {
-	title: "3x3 Roux",
-};
-
-const method = [cornerOLL, cornerPLL, eo, lr, ep];
-
-const Page = () => (
+const Component = () => (
 	<div>
-		<h1>Steps</h1>
+		<StepName>Steps</StepName>
 		<ol className="mb-8 list-decimal pl-6">
 			<li>
 				First Block (FB): With yellow on the top, build a 1x2x3 block on the lower blue (left) face.
@@ -43,8 +31,7 @@ const Page = () => (
 			<Figure name="Corners of the Last Layer (CMLL)" svg={cmllImg} />
 			<Figure name="Last Six Edges (LSE)" svg={lseImg} />
 		</div>
-		<Method method={method} />
 	</div>
 );
 
-export default Page;
+export default Component;
