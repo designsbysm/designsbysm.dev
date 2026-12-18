@@ -29,6 +29,5 @@ export type Step = {
 export type Method = {
 	key: string;
 	name: string;
-	size: string;
 	steps: Step[];
 };

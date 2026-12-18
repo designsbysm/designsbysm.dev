@@ -12,27 +12,23 @@ import { lr } from "./roux/lr";
 
 export const methods: Method[] = [
 	{
-		key: "roux",
+		key: "3x3/roux",
 		name: "3x3 Roux",
-		size: "3x3",
 		steps: [cornerOLL, cornerPLL, eo, lr, ep],
 	},
 	{
-		key: "4lll",
+		key: "3x3/4lll",
 		name: "3x3 4LLL",
-		size: "3x3",
 		steps: [edgeOLL, cornerOLL, cornerPLL, edgePLL],
 	},
 	{
-		key: "intermediate",
+		key: "2x2/intermediate",
 		name: "2x2 Intermediate",
-		size: "2x2",
 		steps: [oll, basic],
 	},
 	{
-		key: "ortega",
+		key: "2x2/ortega",
 		name: "2x2 Ortega",
-		size: "2x2",
 		steps: [oll, pbl],
 	},
 ];

@@ -12,38 +12,36 @@ type MetadataProps = {
 
 export const generateMetadata = async ({ params }: MetadataProps): Promise<Metadata> => {
 	const { size: sizeParam, method: methodParam } = await params;
-	const method = methods.find((m) => m.size === sizeParam && m.key === methodParam);
+	const current = methods.find((m) => m.key === `${sizeParam}/${methodParam}`);
 
 	return {
-		title: method?.name || "Missing Method",
+		title: current?.name || "Missing Method",
 	};
 };
 
 const Page = async ({ params }: PageProps<"/cube/[size]/[method]">) => {
 	const { size: sizeParam, method: methodParam } = await params;
-	const method = methods.find((m) => m.size === sizeParam && m.key === methodParam);
+	const current = methods.find((m) => m.key === `${sizeParam}/${methodParam}`);
+	if (!current) {
+		notFound();
+	}
 
 	let Intro: React.ReactNode | undefined;
-	switch (`${sizeParam} ${methodParam}`) {
-		case "2x2 intermediate":
-		case "2x2 ortega":
-		case "3x3 4lll":
+	switch (current.key) {
+		case "2x2/intermediate":
+		case "2x2/ortega":
+		case "3x3/4lll":
 			break;
-		case "3x3 roux":
+		case "3x3/roux":
 			Intro = <RouxIntro />;
 			break;
 	}
 
-	if (!method) {
-		notFound();
-	}
-
 	return (
 		<>
-			<MethodNavigation method={methodParam} size={sizeParam} />
-			{/*<PageName>{method.name}</PageName>*/}
+			<MethodNavigation current={current} />
 			{Intro}
-			<Method steps={method.steps} />
+			<Method steps={current.steps} />
 		</>
 	);
 };
