@@ -1,4 +1,5 @@
 import Figure from "@/app/cube/components/Figure";
+import FigureGrid from "@/app/cube/components/FigureGrid";
 import { algorithmAddBrackets } from "@/app/cube/lib/algorithm-add-brackets";
 import type { Algorithm } from "@/app/cube/lib/types";
 
@@ -7,7 +8,7 @@ type ComponentProps = {
 };
 
 const Component = ({ algorithm }: ComponentProps) => (
-	<div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:md:grid-cols-6">
+	<FigureGrid>
 		{algorithm.flatMap(algorithmAddBrackets).map((turn, index) => (
 			<Figure
 				algorithm={turn.name}
@@ -16,7 +17,7 @@ const Component = ({ algorithm }: ComponentProps) => (
 				svg={turn.svg}
 			/>
 		))}
-	</div>
+	</FigureGrid>
 );
 
 export default Component;
