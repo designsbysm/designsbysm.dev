@@ -6,7 +6,7 @@ import SiteHeader from "@/components/header";
 export const metadata: Metadata = {
 	title: {
 		default: "Scott A. Matthews :: Development Playground",
-		template: "%s :: Scott A. Matthews",
+		template: "%s :: Development Playground",
 	},
 };
 
