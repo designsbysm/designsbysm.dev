@@ -1,11 +1,11 @@
-import type { Step } from "@/app/cube/lib/types";
+import type { Algorithm } from "@/app/cube/lib/types";
 
-export const algorithmAddBrackets = (step: Step): Step => {
-	if (!Array.isArray(step)) {
-		return step;
+export const algorithmAddBrackets = (turn: Algorithm): Algorithm => {
+	if (!Array.isArray(turn)) {
+		return turn;
 	}
 
-	return step.map((turn, index, list) => {
+	return turn.map((turn, index, list) => {
 		const update = { ...turn };
 
 		if (index === 0) {

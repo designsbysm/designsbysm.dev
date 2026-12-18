@@ -7,7 +7,7 @@ import sbImg from "./sb.svg";
 
 const Component = () => (
 	<div>
-		<StepName>Steps</StepName>
+		<StepName>Summary</StepName>
 		<ol className="mb-8 list-decimal pl-6">
 			<li>
 				First Block (FB): With yellow on the top, build a 1x2x3 block on the lower blue (left) face.

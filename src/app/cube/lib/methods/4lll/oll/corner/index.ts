@@ -1,5 +1,6 @@
 import { face } from "@/app/cube/lib/moves/face";
-import type { Case, Cases } from "@/app/cube/lib/types";
+import { wide } from "@/app/cube/lib/moves/wide";
+import type { Case, Step } from "@/app/cube/lib/types";
 import antisuneImg from "./antisune.svg";
 import bowtieImg from "./bowtie.svg";
 import crossImg from "./cross.svg";
@@ -13,44 +14,55 @@ const antisune: Case = {
 		[face.r.quarter, face.u.half, face.r.prime],
 		[face.u.prime, face.r.quarter, face.u.prime, face.r.prime],
 	],
+	key: "antisune",
 	name: "Antisune",
 	svg: antisuneImg,
 };
 
 const bowtie: Case = {
 	algorithm: [
-		face.f.quarter,
-		face.r.quarter,
-		face.u.prime,
-		[face.r.prime, face.u.prime, face.r.quarter, face.u.quarter],
-		face.r.prime,
 		face.f.prime,
+		[wide.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
+		[wide.r.prime, face.f.quarter, face.r.quarter],
 	],
+	key: "bowtie",
 	name: "Bowtie",
 	svg: bowtieImg,
 };
 
 const cross: Case = {
-	algorithm: [face.r.half, face.u.half, face.r.prime, face.u.half, face.r.half],
+	algorithm: [
+		face.r.quarter,
+		face.u.half,
+		[face.r.prime, face.u.prime, face.r.quarter, face.u.quarter],
+		[face.r.prime, face.u.prime, face.r.quarter, face.u.prime],
+		face.r.prime,
+	],
+	key: "cross",
 	name: "Cross",
 	svg: crossImg,
 };
 
 const hammerhead: Case = {
 	algorithm: [
-		[face.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
-		[face.r.prime, face.f.quarter, face.r.quarter, face.f.prime],
+		[wide.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
+		[wide.r.prime, face.f.quarter, face.r.quarter],
+		face.f.prime,
 	],
+	key: "hammerhead",
 	name: "Hammerhead",
 	svg: hammerheadImg,
 };
 
 const headlights: Case = {
 	algorithm: [
-		face.f.quarter,
-		[face.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
-		face.f.prime,
+		face.r.half,
+		face.d.prime,
+		[face.r.quarter, face.u.half, face.r.prime],
+		face.d.quarter,
+		[face.r.quarter, face.u.half, face.r.quarter],
 	],
+	key: "headlights",
 	name: "Headlights",
 	svg: headlightsImg,
 };
@@ -60,22 +72,27 @@ const sune: Case = {
 		[face.r.quarter, face.u.quarter, face.r.prime, face.u.quarter],
 		[face.r.quarter, face.u.half, face.r.prime],
 	],
+	key: "sune",
 	name: "Sune",
 	svg: suneImg,
 };
 
 const wheel: Case = {
 	algorithm: [
-		face.f.quarter,
-		[face.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
-		[face.r.quarter, face.u.quarter, face.r.prime, face.u.prime],
-		face.f.prime,
+		face.r.quarter,
+		face.u.half,
+		[face.r.half, face.u.prime, face.r.half, face.u.prime],
+		face.r.half,
+		face.u.half,
+		face.r.quarter,
 	],
+	key: "wheel",
 	name: "Wheel",
 	svg: wheelImg,
 };
 
-export const oll: Cases = {
-	cases: [sune, antisune, cross, wheel, hammerhead, headlights, bowtie],
-	name: "OLL Cases",
+export const cornerOLL: Step = {
+	cases: [sune, antisune, cross, wheel, headlights, hammerhead, bowtie],
+	key: "corner-oll",
+	name: "OLL Corner Cases",
 };

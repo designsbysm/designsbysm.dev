@@ -1,5 +1,5 @@
 import { face } from "@/app/cube/lib/moves/face";
-import type { Case, Cases } from "@/app/cube/lib/types";
+import type { Case, Step } from "@/app/cube/lib/types";
 import lastImg from "./last.svg";
 
 const last: Case = {
@@ -10,11 +10,13 @@ const last: Case = {
 		face.d.half,
 		face.r.half,
 	],
+	key: "last",
 	name: "Last",
 	svg: lastImg,
 };
 
-export const basic: Cases = {
+export const basic: Step = {
 	cases: [last],
+	key: "Basic",
 	name: "Basic",
 };

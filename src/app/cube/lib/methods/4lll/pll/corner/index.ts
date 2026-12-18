@@ -1,5 +1,5 @@
 import { face } from "@/app/cube/lib/moves/face";
-import type { Case, Cases } from "@/app/cube/lib/types";
+import type { Case, Step } from "@/app/cube/lib/types";
 import jPermImg from "./j-perm.svg";
 import nPermImg from "./n-perm.svg";
 
@@ -12,6 +12,7 @@ const jPerm: Case = {
 		face.f.quarter,
 		[face.r.half, face.u.prime, face.r.prime],
 	],
+	key: "j-perm",
 	name: "J Perm",
 	svg: jPermImg,
 };
@@ -29,11 +30,13 @@ const nPerm: Case = {
 		face.f.prime,
 		[face.r.quarter, face.u.prime, face.r.quarter],
 	],
+	key: "n-perm",
 	name: "N Perm",
 	svg: nPermImg,
 };
 
-export const cornerPLL: Cases = {
+export const cornerPLL: Step = {
 	cases: [jPerm, nPerm],
+	key: "corner-pll",
 	name: "PLL Corner Cases",
 };

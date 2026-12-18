@@ -1,7 +1,7 @@
-import type { Step, Turn } from "@/app/cube/lib/types";
+import type { Algorithm, Turn } from "@/app/cube/lib/types";
 import { algorithmAddBrackets } from "./algorithm-add-brackets";
 
-export const algorithmString = (algorithm: Step[]) => {
+export const algorithmString = (algorithm: Algorithm[]) => {
 	if (!algorithm) {
 		return "";
 	}

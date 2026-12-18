@@ -1,5 +1,5 @@
 import { face } from "@/app/cube/lib/moves/face";
-import type { Case, Cases } from "@/app/cube/lib/types";
+import type { Case, Step } from "@/app/cube/lib/types";
 import hPermImg from "./h-perm.svg";
 import uPermCCWImg from "./u-perm-ccw.svg";
 import uPermCWImg from "./u-perm-cw.svg";
@@ -12,6 +12,7 @@ const hPerm: Case = {
 		face.u.quarter,
 		face.m.half,
 	],
+	key: "h-prem",
 	name: "H Prem",
 	svg: hPermImg,
 };
@@ -23,6 +24,7 @@ const uPermCCW: Case = {
 		face.u.prime,
 		face.f.half,
 	],
+	key: "u-perm-ccw",
 	name: "U Perm [CCW]",
 	svg: uPermCCWImg,
 };
@@ -34,6 +36,7 @@ const uPermCW: Case = {
 		face.u.quarter,
 		face.f.half,
 	],
+	key: "u-prem-cw",
 	name: "U Prem [CW]",
 	svg: uPermCWImg,
 };
@@ -44,11 +47,13 @@ const zPerm: Case = {
 		[face.u.quarter, face.m.half, face.u.quarter, face.m.half],
 		[face.u.quarter, face.m.prime, face.u.half, face.m.half],
 	],
+	key: "z-perm",
 	name: "Z Perm",
 	svg: zPermImg,
 };
 
-export const edgePLL: Cases = {
+export const edgePLL: Step = {
 	cases: [uPermCW, uPermCCW, hPerm, zPerm],
+	key: "edge-pll",
 	name: "PLL Edge Cases",
 };

@@ -13,7 +13,7 @@ const SiteNavigation = ({ isVisible, setIsVisible }: ComponentProps) => {
 		// biome-ignore lint/a11y/useKeyWithClickEvents: demo site
 		<nav className={classes} onClick={() => setIsVisible(false)}>
 			<SiteNavigationLink href="/">Clock</SiteNavigationLink>
-			<SiteNavigationLink href="/cube">Cube</SiteNavigationLink>
+			<SiteNavigationLink href="/cube/3x3/roux">Cube</SiteNavigationLink>
 			<SiteNavigationLink href="/hue">Hue</SiteNavigationLink>
 		</nav>
 	);
