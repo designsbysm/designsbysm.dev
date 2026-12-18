@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import type React from "react";
 import Method from "@/app/cube/components/Method";
-import PageName from "@/app/cube/components/PageName";
+import MethodNavigation from "@/app/cube/components/MethodNavigation";
 import { methods } from "@/app/cube/lib/methods";
 import RouxIntro from "./intros/roux/Intro";
 
@@ -41,20 +40,10 @@ const Page = async ({ params }: PageProps<"/cube/[size]/[method]">) => {
 
 	return (
 		<>
-			<div className="mb-8 flex flex-row gap-4">
-				{methods.map((method) => {
-					const href = `/cube/${method.size}/${method.key}`;
-
-					return (
-						<Link href={href} key={href}>
-							{method.name}
-						</Link>
-					);
-				})}
-			</div>
-			<PageName>{method.name}</PageName>
+			<MethodNavigation method={methodParam} size={sizeParam} />
+			{/*<PageName>{method.name}</PageName>*/}
 			{Intro}
-			<Method currentPath={`/cube/${sizeParam}/${methodParam}`} steps={method.steps} />
+			<Method steps={method.steps} />
 		</>
 	);
 };

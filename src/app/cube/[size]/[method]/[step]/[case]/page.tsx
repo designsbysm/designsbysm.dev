@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Case from "@/app/cube/components/Case";
-import PageName from "@/app/cube/components/PageName";
+import CaseNavigation from "@/app/cube/components/CaseNavigation";
 import { methods } from "@/app/cube/lib/methods";
 
 const Page = async ({ params }: PageProps<"/cube/[size]/[method]/[step]/[case]">) => {
@@ -15,7 +15,7 @@ const Page = async ({ params }: PageProps<"/cube/[size]/[method]/[step]/[case]">
 
 	return (
 		<>
-			<PageName>{theCase.name}</PageName>
+			<CaseNavigation>{`${step?.name} / ${theCase.name}`}</CaseNavigation>
 			<Case algorithm={theCase.algorithm} />
 		</>
 	);
