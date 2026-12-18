@@ -12,7 +12,7 @@ const udDiagonal: Case = {
 		face.f.half,
 		[face.r.prime, face.u.quarter, face.r.prime],
 	],
-	key: "u+d-diagonals",
+	key: "u-d-diagonals",
 	name: "U & D Diagonals",
 	svg: udDiagonalImg,
 };
@@ -32,7 +32,7 @@ const uDiagonal: Case = {
 
 const ubdDiagonal: Case = {
 	algorithm: [face.r.half, face.f.half, face.r.half],
-	key: "ub+d-diagonal",
+	key: "ub-d-diagonal",
 	name: "UB & D Diagonal",
 	svg: ubdDiagonalImg,
 };
@@ -44,7 +44,7 @@ const ubdb: Case = {
 		face.b.half,
 		[face.u.half, face.r.half, face.u.prime, face.r.half],
 	],
-	key: "ub+db",
+	key: "ub-db",
 	name: "UB & DB",
 	svg: ubdbImg,
 };

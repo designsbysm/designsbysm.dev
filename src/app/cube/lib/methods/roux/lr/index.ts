@@ -7,14 +7,14 @@ import twotImg from "./2t.svg";
 
 const oneBoneTBack: Case = {
 	algorithm: [face.m.quarter, face.u.half, face.m.quarter, [face.u.any, face.m.half, face.u.any]],
-	key: "1b+1t-back",
+	key: "1b-1t-back",
 	name: "1B & 1T [Back]",
 	svg: onebOnetBackImg,
 };
 
 const oneBoneTFront: Case = {
 	algorithm: [face.m.prime, face.u.half, face.m.prime, [face.u.any, face.m.half, face.u.any]],
-	key: "1b+1t-front",
+	key: "1b-1t-front",
 	name: "1B & 1T [Front]",
 	svg: onebOnetFrontImg,
 };

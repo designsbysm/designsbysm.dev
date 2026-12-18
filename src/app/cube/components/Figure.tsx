@@ -4,21 +4,21 @@ import CaseName from "@/app/cube/components/CaseName";
 
 type ComponentProps = {
 	algorithm?: string;
-	name: string;
+	name?: string;
 	svg: StaticImageData;
 };
 
 const Component = ({ algorithm, name, svg }: ComponentProps) => (
 	<div className="flex flex-col gap-2">
 		<Image
-			alt={name}
+			alt={name || algorithm || "Figure"}
 			className="h-auto w-full"
 			height={svg.height}
 			src={svg.src}
 			width={svg.width}
 		/>
-		<CaseName>{name}</CaseName>
-		<CaseAlgorithm>{algorithm}</CaseAlgorithm>
+		{name && <CaseName>{name}</CaseName>}
+		{algorithm && <CaseAlgorithm>{algorithm}</CaseAlgorithm>}
 	</div>
 );
 

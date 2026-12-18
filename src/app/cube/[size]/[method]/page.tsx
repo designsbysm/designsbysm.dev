@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import type React from "react";
 import Method from "@/app/cube/components/Method";
+import PageName from "@/app/cube/components/PageName";
 import { methods } from "@/app/cube/lib/methods";
 import RouxIntro from "./intros/roux/Intro";
 
@@ -9,20 +11,20 @@ type MetadataProps = {
 };
 
 export const generateMetadata = async ({ params }: MetadataProps): Promise<Metadata> => {
-	const { size, method } = await params;
-	const methodData = methods.find((m) => m.size === size && m.key === method);
+	const { size: sizeParam, method: methodParam } = await params;
+	const method = methods.find((m) => m.size === sizeParam && m.key === methodParam);
 
 	return {
-		title: methodData?.name || "Missing Method",
+		title: method?.name || "Missing Method",
 	};
 };
 
 const Page = async ({ params }: PageProps<"/cube/[size]/[method]">) => {
-	const { size, method } = await params;
-	const methodData = methods.find((m) => m.size === size && m.key === method);
+	const { size: sizeParam, method: methodParam } = await params;
+	const method = methods.find((m) => m.size === sizeParam && m.key === methodParam);
 
 	let Intro: React.ReactNode | undefined;
-	switch (`${size} ${method}`) {
+	switch (`${sizeParam} ${methodParam}`) {
 		case "2x2 intermediate":
 		case "2x2 ortega":
 		case "3x3 4lll":
@@ -32,15 +34,15 @@ const Page = async ({ params }: PageProps<"/cube/[size]/[method]">) => {
 			break;
 	}
 
-	if (!methodData) {
-		return <h2 className="mb-8 text-3xl font-extrabold">Missing Method</h2>;
+	if (!method) {
+		notFound();
 	}
 
 	return (
 		<>
-			<h2 className="mb-8 text-3xl font-extrabold">{methodData.name}</h2>
+			<PageName>{method.name}</PageName>
 			{Intro}
-			<Method steps={methodData.steps} />
+			<Method currentPath={`/cube/${sizeParam}/${methodParam}`} steps={method.steps} />
 		</>
 	);
 };

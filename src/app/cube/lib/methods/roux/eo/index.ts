@@ -42,7 +42,7 @@ const fourTtwoB: Case = {
 		face.u.quarter,
 		wide.r.prime,
 	],
-	key: "4t+2b",
+	key: "4t-2b",
 	name: "4T & 2B",
 	svg: fourtTwobImg,
 };
@@ -53,7 +53,7 @@ const oneBoneT: Case = {
 		face.u.quarter,
 		[face.m.prime, face.u.prime, face.m.prime],
 	],
-	key: "1b+1t",
+	key: "1b-1t",
 	name: "1B & 1T",
 	svg: onebOnetImg,
 };
@@ -64,7 +64,7 @@ const oneToneB: Case = {
 		face.u.prime,
 		[face.m.quarter, face.u.prime, face.m.prime],
 	],
-	key: "1t+1b",
+	key: "1t-1b",
 	name: "1T & 1B",
 	svg: onetOnebImg,
 };
@@ -104,7 +104,7 @@ const twoTOpposite: Case = {
 
 const twoTtwoBAdjacent: Case = {
 	algorithm: [face.m.half, face.u.prime, [face.m.prime, face.u.prime, face.m.prime]],
-	key: "2t+2b-adjacent",
+	key: "2t-2b-adjacent",
 	name: "2T & 2B [Adjacent]",
 	svg: twotTwobAdjacentImg,
 };
@@ -115,7 +115,7 @@ const twoTtwoBOpposite: Case = {
 		face.u.half,
 		[face.m.quarter, face.u.prime, face.m.prime],
 	],
-	key: "2t+2b-opposite",
+	key: "2t-2b-opposite",
 	name: "2T & 2B [Opposite]",
 	svg: twotTwobOppositeImg,
 };
