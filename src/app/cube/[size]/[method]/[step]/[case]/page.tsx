@@ -16,9 +16,7 @@ const Page = async ({ params }: PageProps<"/cube/[size]/[method]/[step]/[case]">
 
 	return (
 		<>
-			<div className="pt-4 pb-8 sm:pt-0">
-				<CaseNavigation>{`${step?.name} / ${theCase.name}`}</CaseNavigation>
-			</div>
+			<CaseNavigation>{`${step?.name} / ${theCase.name}`}</CaseNavigation>
 			<Case algorithm={theCase.algorithm} />
 		</>
 	);

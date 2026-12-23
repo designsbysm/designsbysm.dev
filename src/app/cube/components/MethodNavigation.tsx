@@ -4,6 +4,7 @@ import { faChevronDown, faChevronUp } from "@awesome.me/kit-7a84cf3882/icons/cla
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Link from "next/link";
 import { useState } from "react";
+import NavigationWrapper from "@/app/cube/components/NavigationWrapper";
 import { methods } from "@/app/cube/lib/methods";
 import type { Method } from "@/app/cube/lib/types";
 
@@ -15,7 +16,7 @@ const Component = ({ current }: ComponentProps) => {
 	const [open, setOpen] = useState(false);
 
 	return (
-		<div className="relative rounded-md bg-gray-300 p-2">
+		<NavigationWrapper>
 			{/** biome-ignore lint/a11y/useButtonType: demo */}
 			<button
 				className="flex cursor-pointer flex-row items-center gap-2"
@@ -43,7 +44,7 @@ const Component = ({ current }: ComponentProps) => {
 					);
 				})}
 			</div>
-		</div>
+		</NavigationWrapper>
 	);
 };
 
