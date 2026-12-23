@@ -39,7 +39,9 @@ const Page = async ({ params }: PageProps<"/cube/[size]/[method]">) => {
 
 	return (
 		<>
-			<MethodNavigation current={current} />
+			<div className="pt-4 pb-8 sm:pt-0">
+				<MethodNavigation current={current} />
+			</div>
 			{Intro}
 			<Method steps={current.steps} />
 		</>

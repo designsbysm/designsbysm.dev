@@ -6,7 +6,7 @@ import lseImg from "./lse.svg";
 import sbImg from "./sb.svg";
 
 const Component = () => (
-	<div>
+	<>
 		<StepName>Summary</StepName>
 		<ol className="mb-8 list-decimal pl-6">
 			<li>
@@ -31,7 +31,7 @@ const Component = () => (
 			<Figure name="Corners of the Last Layer (CMLL)" svg={cmllImg} />
 			<Figure name="Last Six Edges (LSE)" svg={lseImg} />
 		</div>
-	</div>
+	</>
 );
 
 export default Component;
