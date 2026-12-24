@@ -1,3 +1,5 @@
+import type React from "react";
+
 type ComponentProps = {
 	children: React.ReactNode;
 };
