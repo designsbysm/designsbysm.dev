@@ -11,11 +11,14 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.11",
 		"@designsbysm/shared-config": "^1.0.1",
+		"@serwist/turbopack": "^9.6.0",
 		"@tailwindcss/turbopack": "4.3.5",
 		"@types/hsl-to-hex": "^1.0.2",
 		"@types/node": "26.6.12",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
+		"esbuild": "^0.28.2",
+		"serwist": "^9.6.0",
 		"tailwindcss": "4.3.5",
 		"typescript": "^7.1.2"
 	},
