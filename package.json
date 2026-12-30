@@ -1,6 +1,6 @@
 {
 	"dependencies": {
-		"@awesome.me/kit-7a84cf3882": "^1.0.3",
+		"@awesome.me/kit-7a84cf3882": "^1.0.6",
 		"@fortawesome/fontawesome-svg-core": "^7.3.1",
 		"@fortawesome/react-fontawesome": "^3.5.0",
 		"hsl-to-hex": "^1.0.0",
@@ -9,7 +9,7 @@
 		"react-dom": "19.3.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.11",
+		"@biomejs/biome": "^2.6.12",
 		"@designsbysm/shared-config": "^1.0.1",
 		"@serwist/turbopack": "^9.6.0",
 		"@tailwindcss/turbopack": "4.3.5",
@@ -24,6 +24,7 @@
 	},
 	"license": "SEE LICENSE IN LICENSE",
 	"name": "@designsbysm/designsbysm.dev",
+	"packageManager": "yarn@6.0.0-rc.25",
 	"private": false,
 	"scripts": {
 		"build": "next build",
