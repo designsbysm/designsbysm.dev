@@ -22,13 +22,15 @@
 		"tailwindcss": "4.3.5",
 		"typescript": "^7.1.2"
 	},
+	"license": "SEE LICENSE IN LICENSE",
 	"name": "@designsbysm/designsbysm.dev",
-	"private": true,
+	"private": false,
 	"scripts": {
 		"build": "next build",
 		"dev": "next dev",
 		"lint": "biome check --write",
 		"serve": "next start",
 		"typecheck": "tsc -build -noEmit"
-	}
+	},
+	"version": "1.0.0"
 }
